@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<parameters>
+  <parameter name="IIS Web Application Name" description="" value="site35391" tags="IisApp">
+    <parameterEntry kind="ProviderPath" scope="IisApp" match="^C:\\ZAVRŠNI\ RADOVI\ WP\ 2025\\01\ WEB\ PROGRAMIRANJE\ RADOVI\ 2025\\wp-radovi-2025\\DAROJKOVIC\ ELIZABETA\\BACKEND\\Darbeta\.Assets\.Api\\obj\\Release\\net8\.0\\PubTmp\\Out\\$" />
+  </parameter>
+</parameters>

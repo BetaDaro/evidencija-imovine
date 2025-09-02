@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\Darbeta.Assets.Api.props" />
+</Project>

@@ -1,0 +1,170 @@
+{
+  "Version": 1,
+  "ManifestType": "Build",
+  "Endpoints": [
+    {
+      "Route": "assets/index-DtlSjpDJ.0e496sq00s.js",
+      "AssetFile": "assets/index-DtlSjpDJ.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "211428"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"iCs+9k+zOrS2f7A4dPJ9REyEG+8C5irIZl8upt4TDu8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 02 Sep 2025 10:24:17 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "0e496sq00s"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-iCs+9k+zOrS2f7A4dPJ9REyEG+8C5irIZl8upt4TDu8="
+        },
+        {
+          "Name": "label",
+          "Value": "assets/index-DtlSjpDJ.js"
+        }
+      ]
+    },
+    {
+      "Route": "assets/index-DtlSjpDJ.js",
+      "AssetFile": "assets/index-DtlSjpDJ.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "211428"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"iCs+9k+zOrS2f7A4dPJ9REyEG+8C5irIZl8upt4TDu8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 02 Sep 2025 10:24:17 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-iCs+9k+zOrS2f7A4dPJ9REyEG+8C5irIZl8upt4TDu8="
+        }
+      ]
+    },
+    {
+      "Route": "index.6zl3j028gq.html",
+      "AssetFile": "index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "651"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"AqXRnhh1uSVdakg2tPXdVTggl4h1eB+1+JE9Z15lPj4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 02 Sep 2025 10:24:17 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "6zl3j028gq"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-AqXRnhh1uSVdakg2tPXdVTggl4h1eB+1+JE9Z15lPj4="
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        }
+      ]
+    },
+    {
+      "Route": "index.html",
+      "AssetFile": "index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "651"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"AqXRnhh1uSVdakg2tPXdVTggl4h1eB+1+JE9Z15lPj4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 02 Sep 2025 10:24:17 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-AqXRnhh1uSVdakg2tPXdVTggl4h1eB+1+JE9Z15lPj4="
+        }
+      ]
+    }
+  ]
+}

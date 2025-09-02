@@ -1,0 +1,2 @@
+wwwroot\assets\index-DtlSjpDJ.js
+wwwroot\index.html

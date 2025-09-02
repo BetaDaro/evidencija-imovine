@@ -1,0 +1,228 @@
+{
+  "Version": 1,
+  "Hash": "KHpYCiD4MDwkbr8BJu988/JmA99DyJGSD7kyGY3xEJw=",
+  "Source": "Darbeta.Assets.Api",
+  "BasePath": "_content/Darbeta.Assets.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "Darbeta.Assets.Api\\wwwroot",
+      "Source": "Darbeta.Assets.Api",
+      "ContentRoot": "C:\\ZAVRŠNI RADOVI WP 2025\\01 WEB PROGRAMIRANJE RADOVI 2025\\wp-radovi-2025\\DAROJKOVIC ELIZABETA\\BACKEND\\Darbeta.Assets.Api\\wwwroot\\",
+      "BasePath": "_content/Darbeta.Assets.Api",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\ZAVRŠNI RADOVI WP 2025\\01 WEB PROGRAMIRANJE RADOVI 2025\\wp-radovi-2025\\DAROJKOVIC ELIZABETA\\BACKEND\\Darbeta.Assets.Api\\wwwroot\\assets\\index-DtlSjpDJ.js",
+      "SourceId": "Darbeta.Assets.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\ZAVRŠNI RADOVI WP 2025\\01 WEB PROGRAMIRANJE RADOVI 2025\\wp-radovi-2025\\DAROJKOVIC ELIZABETA\\BACKEND\\Darbeta.Assets.Api\\wwwroot\\",
+      "BasePath": "_content/Darbeta.Assets.Api",
+      "RelativePath": "assets/index-DtlSjpDJ#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "0e496sq00s",
+      "Integrity": "iCs+9k+zOrS2f7A4dPJ9REyEG+8C5irIZl8upt4TDu8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\assets\\index-DtlSjpDJ.js"
+    },
+    {
+      "Identity": "C:\\ZAVRŠNI RADOVI WP 2025\\01 WEB PROGRAMIRANJE RADOVI 2025\\wp-radovi-2025\\DAROJKOVIC ELIZABETA\\BACKEND\\Darbeta.Assets.Api\\wwwroot\\index.html",
+      "SourceId": "Darbeta.Assets.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\ZAVRŠNI RADOVI WP 2025\\01 WEB PROGRAMIRANJE RADOVI 2025\\wp-radovi-2025\\DAROJKOVIC ELIZABETA\\BACKEND\\Darbeta.Assets.Api\\wwwroot\\",
+      "BasePath": "_content/Darbeta.Assets.Api",
+      "RelativePath": "index#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "6zl3j028gq",
+      "Integrity": "AqXRnhh1uSVdakg2tPXdVTggl4h1eB+1+JE9Z15lPj4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "assets/index-DtlSjpDJ.0e496sq00s.js",
+      "AssetFile": "C:\\ZAVRŠNI RADOVI WP 2025\\01 WEB PROGRAMIRANJE RADOVI 2025\\wp-radovi-2025\\DAROJKOVIC ELIZABETA\\BACKEND\\Darbeta.Assets.Api\\wwwroot\\assets\\index-DtlSjpDJ.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "211428"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"iCs+9k+zOrS2f7A4dPJ9REyEG+8C5irIZl8upt4TDu8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 02 Sep 2025 10:24:17 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "0e496sq00s"
+        },
+        {
+          "Name": "label",
+          "Value": "assets/index-DtlSjpDJ.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-iCs+9k+zOrS2f7A4dPJ9REyEG+8C5irIZl8upt4TDu8="
+        }
+      ]
+    },
+    {
+      "Route": "assets/index-DtlSjpDJ.js",
+      "AssetFile": "C:\\ZAVRŠNI RADOVI WP 2025\\01 WEB PROGRAMIRANJE RADOVI 2025\\wp-radovi-2025\\DAROJKOVIC ELIZABETA\\BACKEND\\Darbeta.Assets.Api\\wwwroot\\assets\\index-DtlSjpDJ.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "211428"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"iCs+9k+zOrS2f7A4dPJ9REyEG+8C5irIZl8upt4TDu8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 02 Sep 2025 10:24:17 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-iCs+9k+zOrS2f7A4dPJ9REyEG+8C5irIZl8upt4TDu8="
+        }
+      ]
+    },
+    {
+      "Route": "index.6zl3j028gq.html",
+      "AssetFile": "C:\\ZAVRŠNI RADOVI WP 2025\\01 WEB PROGRAMIRANJE RADOVI 2025\\wp-radovi-2025\\DAROJKOVIC ELIZABETA\\BACKEND\\Darbeta.Assets.Api\\wwwroot\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "651"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"AqXRnhh1uSVdakg2tPXdVTggl4h1eB+1+JE9Z15lPj4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 02 Sep 2025 10:24:17 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "6zl3j028gq"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-AqXRnhh1uSVdakg2tPXdVTggl4h1eB+1+JE9Z15lPj4="
+        }
+      ]
+    },
+    {
+      "Route": "index.html",
+      "AssetFile": "C:\\ZAVRŠNI RADOVI WP 2025\\01 WEB PROGRAMIRANJE RADOVI 2025\\wp-radovi-2025\\DAROJKOVIC ELIZABETA\\BACKEND\\Darbeta.Assets.Api\\wwwroot\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "651"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"AqXRnhh1uSVdakg2tPXdVTggl4h1eB+1+JE9Z15lPj4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 02 Sep 2025 10:24:17 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-AqXRnhh1uSVdakg2tPXdVTggl4h1eB+1+JE9Z15lPj4="
+        }
+      ]
+    }
+  ]
+}

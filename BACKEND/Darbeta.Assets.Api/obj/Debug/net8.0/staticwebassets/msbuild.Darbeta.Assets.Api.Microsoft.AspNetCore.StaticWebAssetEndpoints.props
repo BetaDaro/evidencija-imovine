@@ -1,0 +1,28 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/Darbeta.Assets.Api/assets/index-DtlSjpDJ.0e496sq00s.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\assets\index-DtlSjpDJ.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"0e496sq00s"},{"Name":"integrity","Value":"sha256-iCs\u002B9k\u002BzOrS2f7A4dPJ9REyEG\u002B8C5irIZl8upt4TDu8="},{"Name":"label","Value":"_content/Darbeta.Assets.Api/assets/index-DtlSjpDJ.js"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"211428"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022iCs\u002B9k\u002BzOrS2f7A4dPJ9REyEG\u002B8C5irIZl8upt4TDu8=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Sep 2025 10:24:17 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Darbeta.Assets.Api/assets/index-DtlSjpDJ.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\assets\index-DtlSjpDJ.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-iCs\u002B9k\u002BzOrS2f7A4dPJ9REyEG\u002B8C5irIZl8upt4TDu8="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"211428"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022iCs\u002B9k\u002BzOrS2f7A4dPJ9REyEG\u002B8C5irIZl8upt4TDu8=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Sep 2025 10:24:17 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Darbeta.Assets.Api/index.6zl3j028gq.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"6zl3j028gq"},{"Name":"integrity","Value":"sha256-AqXRnhh1uSVdakg2tPXdVTggl4h1eB\u002B1\u002BJE9Z15lPj4="},{"Name":"label","Value":"_content/Darbeta.Assets.Api/index.html"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"651"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022AqXRnhh1uSVdakg2tPXdVTggl4h1eB\u002B1\u002BJE9Z15lPj4=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Sep 2025 10:24:17 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Darbeta.Assets.Api/index.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-AqXRnhh1uSVdakg2tPXdVTggl4h1eB\u002B1\u002BJE9Z15lPj4="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"651"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022AqXRnhh1uSVdakg2tPXdVTggl4h1eB\u002B1\u002BJE9Z15lPj4=\u0022"},{"Name":"Last-Modified","Value":"Tue, 02 Sep 2025 10:24:17 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>

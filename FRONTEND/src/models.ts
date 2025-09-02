@@ -1,0 +1,1 @@
+export interface Category{ id:number; name:string; } export interface Location{ id:number; name:string; } export interface Employee{ id:number; fullName:string; } export interface Asset{ id:number; name:string; value:number; categoryId:number; locationId?:number|null; employeeId?:number|null; }

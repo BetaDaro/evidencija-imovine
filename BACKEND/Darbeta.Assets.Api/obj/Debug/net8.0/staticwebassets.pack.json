@@ -1,0 +1,33 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\ZAVRŠNI RADOVI WP 2025\\01 WEB PROGRAMIRANJE RADOVI 2025\\wp-radovi-2025\\DAROJKOVIC ELIZABETA\\BACKEND\\Darbeta.Assets.Api\\wwwroot\\assets\\index-DtlSjpDJ.js",
+      "PackagePath": "staticwebassets\\assets\\index-DtlSjpDJ.js"
+    },
+    {
+      "Id": "C:\\ZAVRŠNI RADOVI WP 2025\\01 WEB PROGRAMIRANJE RADOVI 2025\\wp-radovi-2025\\DAROJKOVIC ELIZABETA\\BACKEND\\Darbeta.Assets.Api\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Darbeta.Assets.Api.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Darbeta.Assets.Api.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.Darbeta.Assets.Api.props",
+      "PackagePath": "build\\Darbeta.Assets.Api.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.Darbeta.Assets.Api.props",
+      "PackagePath": "buildMultiTargeting\\Darbeta.Assets.Api.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.Darbeta.Assets.Api.props",
+      "PackagePath": "buildTransitive\\Darbeta.Assets.Api.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
